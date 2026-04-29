@@ -1,0 +1,3 @@
+../source/key.c:11:6:key_init	16	static
+../source/key.c:21:6:key_getPressEv	24	static
+../source/key.c:32:6:key_periodicTask1ms	16	static

@@ -1,0 +1,17 @@
+C:\nxp\default_workspace\SD2_TP2_v2.0\CMSIS/core_cm0plus.h:840:22:__NVIC_SetPriority	24	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\CMSIS/core_cm0plus.h:994:26:SysTick_Config	16	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_clock.h:601:20:CLOCK_EnableClock	24	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_port.h:268:20:PORT_SetPinConfig	32	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_gpio.h:161:20:GPIO_PinWrite	24	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_gpio.h:188:20:GPIO_PortSet	16	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_gpio.h:208:20:GPIO_PortClear	16	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_gpio.h:231:20:GPIO_PortToggle	16	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_gpio.h:258:24:GPIO_PinRead	16	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_gpio.h:267:24:GPIO_ReadPinInput	16	static
+../source/SD2_board.c:58:6:board_init	40	static
+../source/SD2_board.c:140:6:board_setLed	16	static
+../source/SD2_board.c:159:6:board_setOledPin	16	static
+../source/SD2_board.c:164:6:board_getSw	16	static
+../source/SD2_board.c:168:6:board_configSPI0	40	static
+../source/SD2_board.c:214:6:board_SPISend	32	static
+../source/SD2_board.c:226:6:TP2_board_init	8	static

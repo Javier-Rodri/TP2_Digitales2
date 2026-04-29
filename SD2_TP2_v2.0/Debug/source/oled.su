@@ -1,0 +1,17 @@
+../source/oled.c:111:13:writeCommand	16	static
+../source/oled.c:125:13:writeData	16	static
+../source/oled.c:140:13:writeDataLen	160	static
+../source/oled.c:159:13:runInitSequence	8	static
+../source/oled.c:204:13:hLine	32	static
+../source/oled.c:231:13:vLine	32	static
+../source/oled.c:257:6:oled_init	16	static
+../source/oled.c:283:6:oled_setContrast	16	static
+../source/oled.c:299:6:oled_putPixel	48	static
+../source/oled.c:360:6:oled_line	40	static
+../source/oled.c:450:6:oled_circle	64	static
+../source/oled.c:587:6:oled_rect	24	static
+../source/oled.c:608:6:oled_fillRect	32	static
+../source/oled.c:655:6:oled_clearScreen	32	static
+../source/oled.c:672:9:oled_putChar	32	static
+../source/oled.c:712:6:oled_putString	32	static
+../source/oled.c:730:6:oled_inform_max_acc	96	static

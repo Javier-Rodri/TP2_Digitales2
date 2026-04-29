@@ -1,0 +1,2 @@
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_clock.h:643:20:CLOCK_SetLpsci0Clock	16	static
+../board/board.c:54:6:BOARD_InitDebugConsole	16	static

@@ -1,0 +1,7 @@
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_clock.h:791:20:CLOCK_SetSimSafeDivs	8	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_clock.h:865:20:CLOCK_SetLowPowerEnable	16	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_smc.h:286:20:SMC_SetPowerModeProtection	16	static
+../source/power_Modes.c:12:6:APP_Init	8	static
+../source/power_Modes.c:21:6:APP_SetClockVlpr	16	static
+../source/power_Modes.c:43:6:APP_SetClockRunFromVlpr	32	static
+../source/power_Modes.c:74:6:APP_ShowPowerMode	16	static

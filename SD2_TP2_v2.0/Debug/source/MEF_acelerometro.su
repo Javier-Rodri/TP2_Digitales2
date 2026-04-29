@@ -1,0 +1,4 @@
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_smc.h:305:33:SMC_GetPowerModeState	16	static
+../source/MEF_acelerometro.c:37:13:MEF_acelerometro_init	8	static
+../source/MEF_acelerometro.c:53:13:MEF_acelerometro	8	static
+../source/MEF_acelerometro.c:138:6:MEF_acelerometro_task_1ms	8	static

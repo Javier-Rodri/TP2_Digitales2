@@ -1,0 +1,5 @@
+C:\nxp\default_workspace\SD2_TP2_v2.0\CMSIS/core_cm0plus.h:840:22:__NVIC_SetPriority	24	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\CMSIS/core_cm0plus.h:994:26:SysTick_Config	16	static
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_smc.h:305:33:SMC_GetPowerModeState	16	static
+../source/main_TP2.c:8:5:main	8	static
+../source/main_TP2.c:33:6:SysTick_Handler	8	static

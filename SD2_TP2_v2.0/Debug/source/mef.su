@@ -1,0 +1,6 @@
+C:\nxp\default_workspace\SD2_TP2_v2.0\drivers/fsl_smc.h:305:33:SMC_GetPowerModeState	16	static
+../source/mef.c:30:13:mef_init	8	static
+../source/mef.c:41:13:mef	40	static
+../source/mef.c:98:13:mef_task1ms	8	static
+../source/mef.c:108:13:mef_freeFall	8	static
+../source/mef.c:112:13:mef_reposo	16	static
